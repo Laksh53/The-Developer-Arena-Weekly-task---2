@@ -1,0 +1,58 @@
+test case 1:
+
+        Enter the name:ram
+        Enter the mark:97
+
+
+        Student Name : ram 
+        Mark : 97
+        Grade : A
+        Message : Excellent good job
+
+
+test case 2:
+
+        Enter the name:sri ram
+        Enter the mark:83
+
+
+        Student Name : sri ram 
+        Mark : 83
+        Grade : B
+        Message : Very Good ! keep it up
+
+
+test case 3:
+
+        Enter the name:nava
+        Enter the mark:78
+
+
+        Student Name : nava 
+        Mark : 78
+        Grade : C
+        Message : Good job
+
+
+test case 4:
+
+        Enter the name:saravanan
+        Enter the mark:66
+
+
+        Student Name : saravanan 
+        Mark : 66
+        Grade : D
+        Message : You passed
+
+
+test case 5:
+
+        Enter the name:laksh
+        Enter the mark:49
+
+
+        Student Name : laksh 
+        Mark : 49
+        Grade : F
+        Message : you Failed, try again
